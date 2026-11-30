@@ -14,7 +14,7 @@ export const SITE = {
   ogImage: '/og-image.jpg',
   /** Bio highlight stat. */
   stat: {
-    value: '10.3M+',
+    value: '10.7M+',
     label: 'Spotify streams',
   },
 } as const;
